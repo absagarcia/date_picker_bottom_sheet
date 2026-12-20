@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - molten_glass (0.0.1):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - molten_glass (from `.symlinks/plugins/molten_glass/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  molten_glass:
+    :path: ".symlinks/plugins/molten_glass/ios"
+
+SPEC CHECKSUMS:
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  molten_glass: 051b5a3acc952390529b7961a527fc2595d6faf2
+
+PODFILE CHECKSUM: 3ba3a73b1b12adcf321a227a745625fe0888cc82
+
+COCOAPODS: 1.16.2

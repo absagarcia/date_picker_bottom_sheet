@@ -1,0 +1,22 @@
+name: date_picker_bottom_sheet_example
+description: Example project demonstrating the use of date_picker_bottom_sheet.
+publish_to: "none" # Prevents this example from being published as a package.
+environment:
+  sdk: ^3.13.0
+dependencies:
+  flutter:
+    sdk: flutter
+  date_picker_bottom_sheet:
+    path: ../ # Uses the local package during development.
+  material_ui: ^1.0.0
+
+dev_dependencies:
+  flutter_lints: ^2.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  config:
+    # molten_glass 0.0.1 doesn't resolve with Swift Package Manager.
+    enable-swift-package-manager: false
