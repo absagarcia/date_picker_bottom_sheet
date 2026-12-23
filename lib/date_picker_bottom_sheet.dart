@@ -221,21 +221,24 @@ class _DatePickerBottomSheetState extends State<DatePickerBottomSheet> {
 
     await showModalBottomSheet<void>(
       context: context,
-      builder: (sheetContext) => Container(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          children: [
-            _buildHeader(sheetContext),
-            Expanded(child: calendar),
-            const SizedBox(height: 10),
-            SizedBox(
-              width: double.infinity,
-              child: ElevatedButton(
-                onPressed: () => confirm(sheetContext),
-                child: Text(widget.confirmButtonText),
+      builder: (sheetContext) => SafeArea(
+        top: false,
+        child: Container(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            children: [
+              _buildHeader(sheetContext),
+              Expanded(child: calendar),
+              const SizedBox(height: 10),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () => confirm(sheetContext),
+                  child: Text(widget.confirmButtonText),
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

@@ -6,7 +6,7 @@ Flutter package with one public widget, `DatePickerBottomSheet`: a read-only `Te
 
 - `lib/date_picker_bottom_sheet.dart`: the whole package.
 - `test/`: widget tests for the package.
-- `example/`: demo app (iOS) with the standard and the glass calendar.
+- `example/`: demo app (Android and iOS) with the standard and the glass calendar.
 - `assets/`: screenshots used by `README.md`.
 
 ## Commands

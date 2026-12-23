@@ -232,5 +232,61 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(CalendarDatePicker), findsNothing);
     });
+
+    testWidgets(
+      'selects a date on Android with both standard and glass sheets',
+      variant: TargetPlatformVariant.only(TargetPlatform.android),
+      (tester) async {
+        final standardController = TextEditingController(text: '10-01-2030');
+        final glassController = TextEditingController(text: '10-01-2030');
+
+        await tester.pumpWidget(
+          MaterialApp(
+            home: MediaQuery(
+              data: const MediaQueryData(padding: EdgeInsets.only(bottom: 48)),
+              child: Scaffold(
+                body: Column(
+                  children: [
+                    DatePickerBottomSheet(
+                      controller: standardController,
+                      labelText: 'Standard',
+                      firstDate: DateTime(2030, 1, 1),
+                      lastDate: DateTime(2030, 1, 31),
+                    ),
+                    DatePickerBottomSheet(
+                      controller: glassController,
+                      labelText: 'Liquid Glass',
+                      useGlass: true,
+                      firstDate: DateTime(2030, 1, 1),
+                      lastDate: DateTime(2030, 1, 31),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        );
+
+        // Standard sheet keeps the confirm button above bottom system insets.
+        await tester.tap(find.text('Standard'));
+        await tester.pumpAndSettle();
+        expect(find.byType(SafeArea), findsOneWidget);
+        await tester.tap(find.text('15'));
+        await tester.tap(find.text('Accept'));
+        await tester.pumpAndSettle();
+        expect(standardController.text, '15-01-2030');
+
+        // Liquid Glass sheet uses the Flutter imitation on Android.
+        await tester.tap(find.text('Liquid Glass'));
+        await tester.pumpAndSettle();
+        expect(find.byType(GlassSurface), findsOneWidget);
+        await tester.tap(find.text('20'));
+        await tester.pumpAndSettle();
+        await tester.ensureVisible(find.byType(GlassButton));
+        await tester.tap(find.byType(GlassButton));
+        await tester.pumpAndSettle();
+        expect(glassController.text, '20-01-2030');
+      },
+    );
   });
 }
