@@ -22,7 +22,7 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  date_picker_bottom_sheet: ^1.1.0
+  date_picker_bottom_sheet: ^1.1.1
 ```
 
 Requires Flutter 3.47 and Dart 3.13 or later.

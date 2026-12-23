@@ -1,6 +1,6 @@
 name: date_picker_bottom_sheet
 description: A Flutter package providing a customizable TextFormField with an integrated date picker presented in a bottom sheet, ideal for seamless date selection in forms and applications.
-version: 1.1.0
+version: 1.1.1
 homepage: https://github.com/absagarcia/date_picker_textfield
 
 environment:
