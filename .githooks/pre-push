@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ZERO_OID="0000000000000000000000000000000000000000"
+has_commits_to_push=false
+
+if [ -t 0 ]; then
+  has_commits_to_push=true
+else
+  while read -r _local_ref local_oid _remote_ref _remote_oid; do
+    if [ -n "${local_oid:-}" ] && [ "$local_oid" != "$ZERO_OID" ]; then
+      has_commits_to_push=true
+      break
+    fi
+  done
+fi
+
+if [ "$has_commits_to_push" = false ]; then
+  exit 0
+fi
+
+ROOT_DIR="$(git rev-parse --show-toplevel)"
+echo "Running pre-push checks before pushing..."
+"$ROOT_DIR/tool/check.sh"

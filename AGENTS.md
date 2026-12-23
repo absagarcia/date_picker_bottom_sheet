@@ -15,6 +15,8 @@ Run from the repository root:
 
 ```sh
 flutter pub get
+./tool/setup_hooks.sh   # Enable the pre-push hook (.githooks/pre-push)
+./tool/check.sh         # Format check, analyze and tests for package + example
 dart format lib test example/lib example/test
 flutter analyze
 flutter test

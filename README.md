@@ -92,12 +92,24 @@ flutter:
 
 ## Contributing
 
-We welcome contributions! To contribute to this project:
+We welcome contributions! All changes to `main` must go through a pull request with passing CI checks and maintainer approval.
 
-1. Fork the repository.
-2. Create a new branch.
-3. Make your changes.
-4. Submit a pull request.
+To contribute to this project:
+
+1. Fork the repository and create a new branch.
+2. Enable the pre-push Git hook so formatting, analysis and tests run automatically before every `git push`:
+
+   ```sh
+   ./tool/setup_hooks.sh
+   ```
+
+3. Make your changes and run the full check suite at any time:
+
+   ```sh
+   ./tool/check.sh
+   ```
+
+4. Push your branch and open a pull request targeting `main`.
 
 ## Support me
 
