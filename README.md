@@ -2,8 +2,8 @@
 
 `DatePickerBottomSheet` is a customizable widget that combines a `TextFormField` with a calendar in a bottom sheet, providing a user-friendly date input experience.
 
-| Standard | Liquid Glass (iOS 26+) | Liquid Glass (imitation) |
-|---|---|---|
+| Standard                                                                              | Liquid Glass (iOS 26+)                                                                 | Liquid Glass (imitation)                                                                                   |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | <img src="assets/standard.png" alt="Standard calendar in a bottom sheet" width="240"> | <img src="assets/glass.png" alt="Calendar on Apple's native Liquid Glass" width="240"> | <img src="assets/glass-imitation.png" alt="Calendar on the Flutter imitation of Liquid Glass" width="240"> |
 
 ## Features
@@ -68,27 +68,27 @@ flutter:
 
 ## Properties
 
-| Property | Description | Default |
-|---|---|---|
-| `controller` | Controller for the text field. | An internal controller |
-| `validator` | Validates the text field. | None |
-| `onChanged` | Called with the formatted date when it is confirmed. | None |
-| `decoration` | Decoration of the text field. Overrides `labelText`, `hintText` and `suffixIcon`. | None |
-| `labelText` | Label of the text field. | `'Select a date'` |
-| `hintText` | Hint of the text field. | The date format in uppercase |
-| `suffixIcon` | Widget at the end of the text field. | A calendar icon |
-| `style` | Text style of the text field. | None |
-| `dateFormat` | Format used to display and parse dates. | `'dd-MM-yyyy'` |
-| `firstDate` | Earliest selectable date. | Today |
-| `lastDate` | Latest selectable date. | Five years from today |
-| `selectableFutureOnly` | Disables days before today. To pick past dates, set it to `false` and set an earlier `firstDate`. | `true` |
-| `selectableDayPredicate` | Decides which days are selectable. Replaces `selectableFutureOnly`. | None |
-| `bottomSheetText` | Title of the bottom sheet. | `'Select a date'` |
-| `confirmButtonText` | Text of the confirm button. | `'Accept'` |
-| `cancelButtonText` | Not shown at the moment: the sheet closes with an icon. | `'Cancel'` |
-| `useGlass` | Draws the calendar and its button on Liquid Glass. | `false` |
-| `glassStyle` | `GlassStyle.regular` (blurred) or `GlassStyle.clear` (see-through). | `GlassStyle.regular` |
-| `glassTint` | Color of the confirm button's glass. | The theme's primary color |
+| Property                 | Description                                                                                       | Default                      |
+| ------------------------ | ------------------------------------------------------------------------------------------------- | ---------------------------- |
+| `controller`             | Controller for the text field.                                                                    | An internal controller       |
+| `validator`              | Validates the text field.                                                                         | None                         |
+| `onChanged`              | Called with the formatted date when it is confirmed.                                              | None                         |
+| `decoration`             | Decoration of the text field. Overrides `labelText`, `hintText` and `suffixIcon`.                 | None                         |
+| `labelText`              | Label of the text field.                                                                          | `'Select a date'`            |
+| `hintText`               | Hint of the text field.                                                                           | The date format in uppercase |
+| `suffixIcon`             | Widget at the end of the text field.                                                              | A calendar icon              |
+| `style`                  | Text style of the text field.                                                                     | None                         |
+| `dateFormat`             | Format used to display and parse dates.                                                           | `'dd-MM-yyyy'`               |
+| `firstDate`              | Earliest selectable date.                                                                         | Today                        |
+| `lastDate`               | Latest selectable date.                                                                           | Five years from today        |
+| `selectableFutureOnly`   | Disables days before today. To pick past dates, set it to `false` and set an earlier `firstDate`. | `true`                       |
+| `selectableDayPredicate` | Decides which days are selectable. Replaces `selectableFutureOnly`.                               | None                         |
+| `bottomSheetText`        | Title of the bottom sheet.                                                                        | `'Select a date'`            |
+| `confirmButtonText`      | Text of the confirm button.                                                                       | `'Accept'`                   |
+| `cancelButtonText`       | Not shown at the moment: the sheet closes with an icon.                                           | `'Cancel'`                   |
+| `useGlass`               | Draws the calendar and its button on Liquid Glass.                                                | `false`                      |
+| `glassStyle`             | `GlassStyle.regular` (blurred) or `GlassStyle.clear` (see-through).                               | `GlassStyle.regular`         |
+| `glassTint`              | Color of the confirm button's glass.                                                              | The theme's primary color    |
 
 ## Contributing
 
