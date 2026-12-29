@@ -20,3 +20,8 @@
 - Explicitly declared supported platforms (`android`, `ios`, `linux`, `macos`, `web`, `windows`) in `pubspec.yaml` so pub.dev lists all platforms supported by the package instead of only iOS.
 - Wrapped the standard bottom sheet in `SafeArea(top: false)` so the confirm button stays above the system navigation bar on edge-to-edge Android devices.
 - Added Android support to the example app and Android-targeted widget tests.
+
+## 1.1.2
+
+- Formatted markdown tables in `README.md`.
+- Updated the Buy Me a Coffee link and contributing instructions in `README.md`.
